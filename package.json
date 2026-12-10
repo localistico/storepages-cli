@@ -28,5 +28,8 @@
   },
   "devDependencies": {
     "vitest": "^4.1.4"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
